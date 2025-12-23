@@ -9,6 +9,7 @@ int main()
 {
 	// Print Hello World to the console
 	cout << "Hello World!" << endl;
+	cout << "SRH Core Engine Initialized Successfully." << endl;
 	// Return success code
 	return 0;
 }
